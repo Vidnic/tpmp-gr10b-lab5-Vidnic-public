@@ -1,0 +1,11 @@
+1. Метод count используется для получения количества элементов в NSArray
+
+2. Правильный ответ: B и D
+   B) NSMutableArray *array = [[NSMutableArray alloc] init];
+   D) NSMutableArray *array = [NSMutableArray array];
+
+3. Метод addObject: используется для добавления элемента в конец mutable массива
+
+4. При попытке получить доступ к элементу по индексу, превышающему размер массива, возникнет исключение NSRangeException
+
+5. Чтобы получить последний элемент массива: [array lastObject] или array[array.count - 1]
