@@ -1,0 +1,13 @@
+Тест 1:
+Входные данные: Pavel Vidyuk, 19, IKBO-10
+Ожидаемый результат: Student: Pavel Vidyuk, age: 19, group: IKBO-10
+Фактический результат: Student: Pavel Vidyuk, age: 19, group: IKBO-10
+Тест пройден: Да
+
+Тест 2:
+Входные данные: Ivan Petrov, 20, IKBO-11
+Ожидаемый результат: Student: Ivan Petrov, age: 20, group: IKBO-11
+Фактический результат: Student: Ivan Petrov, age: 20, group: IKBO-11
+Тест пройден: Да
+
+
